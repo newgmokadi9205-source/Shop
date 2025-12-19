@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>ADITYA E-COMMERCE</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+/* BACKGROUND */
+body{
+    background: radial-gradient(circle at top, #0f2027, #203a43, #000);
+    color:white;
+    min-height:100vh;
+}
+
+/* NAVBAR */
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 25px;
+    background:rgba(0,0,0,0.7);
+    backdrop-filter:blur(10px);
+    box-shadow:0 0 20px cyan;
+}
+
+nav h1{
+    letter-spacing:2px;
+}
+
+.stats{
+    display:flex;
+    gap:20px;
+    font-size:0.9rem;
+}
+
+/* XP BAR */
+.xp-bar{
+    width:120px;
+    height:10px;
+    background:#222;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.xp{
+    width:60%;
+    height:100%;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+}
+
+/* HEADER */
+header{
+    text-align:center;
+    padding:35px 20px;
+}
+
+header h2{
+    font-size:2.3rem;
+    text-shadow:0 0 15px cyan;
+}
+
+header p{
+    opacity:0.85;
+}
+
+/* GRID */
+.container{
+    padding:30px;
+}
+
+.shop-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+.card{
+    background:rgba(255,255,255,0.07);
+    border:2px solid rgba(0,255,255,0.3);
+    border-radius:18px;
+    padding:25px;
+    text-align:center;
+    transition:0.4s;
+    position:relative;
+    overflow:hidden;
+}
+
+.card.locked{
+    filter:grayscale(1);
+    opacity:0.5;
+}
+
+.card:hover{
+    transform:translateY(-10px) scale(1.05);
+    box-shadow:0 0 35px cyan;
+}
+
+.badge{
+    position:absolute;
+    top:15px;
+    right:15px;
+    background:#ff004f;
+    padding:5px 12px;
+    border-radius:20px;
+    font-size:0.75rem;
+}
+
+/* ICON */
+.icon{
+    font-size:3.4rem;
+    margin-bottom:15px;
+}
+
+/* BUTTON */
+button{
+    margin-top:15px;
+    padding:10px 25px;
+    border:none;
+    border-radius:25px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    box-shadow:0 0 20px cyan;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:15px;
+    opacity:0.6;
+    font-size:0.85rem;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h1>🛒 ADITYA E-COMMERCE</h1>
+    <div class="stats">
+        <div>👤 Aditya | Level 3</div>
+        <div>💰 Coins: 1200</div>
+        <div class="xp-bar"><div class="xp"></div></div>
+    </div>
+</nav>
+
+<header>
+    <h2>🎮 Welcome to Shopping Arena</h2>
+    <p>Unlock levels • Earn coins • Buy smart</p>
+</header>
+
+<div class="container">
+    <div class="shop-grid">
+
+        <div class="card">
+            <div class="badge">UNLOCKED</div>
+            <div class="icon">⚔️</div>
+            <h3>Level 1 Store</h3>
+            <p>Electronics & Gadgets</p>
+            <button>Enter Store</button>
+        </div>
+
+        <div class="card">
+            <div class="badge">UNLOCKED</div>
+            <div class="icon">🧥</div>
+            <h3>Level 2 Store</h3>
+            <p>Fashion & Clothing</p>
+            <button>Enter Store</button>
+        </div>
+
+        <div class="card locked">
+            <div class="badge">LOCKED</div>
+            <div class="icon">🎧</div>
+            <h3>Level 3 Store</h3>
+            <p>Accessories & Audio</p>
+            <button disabled>Reach Level 4</button>
+        </div>
+
+        <div class="card locked">
+            <div class="badge">LOCKED</div>
+            <div class="icon">💎</div>
+            <h3>Level 4 Store</h3>
+            <p>Premium Deals</p>
+            <button disabled>Reach Level 5</button>
+        </div>
+
+    </div>
+</div>
+
+<footer>
+    © 2025 ADITYA E-COMMERCE • Game UI Version
+</footer>
+
+</body>
+</html>
